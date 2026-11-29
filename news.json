@@ -1,5 +1,13 @@
 [
   {
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "source": "BleepingComputer",
+    "published": "2026-11-29",
+    "tag": "CYBER NEWS"
+  },
+  {
     "title": "College Board confirms data breach after unauthorized password changes",
     "summary": "Acompanhe a reportagem na fonte original.",
     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -13,14 +21,6 @@
     "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
     "source": "BleepingComputer",
     "published": "2026-11-28",
-    "tag": "CYBER NEWS"
-  },
-  {
-    "title": "New Boston Scientific data breach exposes personal, medical info",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-    "source": "BleepingComputer",
-    "published": "2026-11-27",
     "tag": "CYBER NEWS"
   }
 ]
