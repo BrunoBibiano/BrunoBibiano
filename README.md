@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"><img src="./assets/news-1.gif" alt="New Balance Japan suffers breach exposing 3.7 million customer records" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"><img src="./assets/news-2.gif" alt="College Board confirms data breach after unauthorized password changes" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"><img src="./assets/news-3.gif" alt="Q-Dir and DesktopOK Windows utilities compromised to push Python RAT" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"><img src="./assets/news-1.gif" alt="Turnitin confirms student data exposed in education platform breach" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"><img src="./assets/news-2.gif" alt="German drugstore dm discloses Bazaarvoice customer data breach" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"><img src="./assets/news-3.gif" alt="Hackers exploit critical WordPress WP Rocket flaw to breach sites" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-11-29 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-11-30 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
