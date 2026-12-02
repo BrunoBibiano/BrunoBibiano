@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"><img src="./assets/news-1.gif" alt="Turnitin confirms student data exposed in education platform breach" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"><img src="./assets/news-2.gif" alt="German drugstore dm discloses Bazaarvoice customer data breach" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"><img src="./assets/news-3.gif" alt="Hackers exploit critical WordPress WP Rocket flaw to breach sites" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"><img src="./assets/news-1.gif" alt="Fake 2FA and AI apps on Microsoft Store hide backdoors" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"><img src="./assets/news-2.gif" alt="UK probes suspected AI-powered cyberattack on pensions department" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"><img src="./assets/news-3.gif" alt="Canada says AI-driven attack breached its export permit system" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-11-30 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-01 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
