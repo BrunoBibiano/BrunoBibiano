@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"><img src="./assets/news-1.gif" alt="Fake 2FA and AI apps on Microsoft Store hide backdoors" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"><img src="./assets/news-2.gif" alt="UK probes suspected AI-powered cyberattack on pensions department" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"><img src="./assets/news-3.gif" alt="Canada says AI-driven attack breached its export permit system" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"><img src="./assets/news-1.gif" alt="UK announces ransomware payment ban for public sector orgs" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"><img src="./assets/news-2.gif" alt="Port of Rotterdam Authority discloses data breach after cyberattack" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"><img src="./assets/news-3.gif" alt="Osaic Wealth data breach impacts personal info of 3.3 million people" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-01 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-03 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">

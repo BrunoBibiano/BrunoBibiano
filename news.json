@@ -1,26 +1,26 @@
 [
   {
-    "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+    "title": "UK announces ransomware payment ban for public sector orgs",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+    "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
     "source": "BleepingComputer",
-    "published": "2026-12-01",
+    "published": "2026-12-03",
+    "tag": "RANSOMWARE"
+  },
+  {
+    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+    "source": "BleepingComputer",
+    "published": "2026-12-03",
     "tag": "CYBER NEWS"
   },
   {
-    "title": "UK probes suspected AI-powered cyberattack on pensions department",
+    "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+    "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
     "source": "BleepingComputer",
-    "published": "2026-12-01",
-    "tag": "CYBER NEWS"
-  },
-  {
-    "title": "Canada says AI-driven attack breached its export permit system",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-    "source": "BleepingComputer",
-    "published": "2026-12-01",
+    "published": "2026-12-02",
     "tag": "CYBER NEWS"
   }
 ]
