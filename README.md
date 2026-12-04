@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"><img src="./assets/news-1.gif" alt="UK announces ransomware payment ban for public sector orgs" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"><img src="./assets/news-2.gif" alt="Port of Rotterdam Authority discloses data breach after cyberattack" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"><img src="./assets/news-3.gif" alt="Osaic Wealth data breach impacts personal info of 3.3 million people" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"><img src="./assets/news-1.gif" alt="Hackers now exploiting critical Veeam flaws patched in August" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"><img src="./assets/news-2.gif" alt="Woolworths discloses data breach affecting up to 14 million Australians" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"><img src="./assets/news-3.gif" alt="Hackers exploit new Acronis Backup vulnerability in the wild" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-03 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-04 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">

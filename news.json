@@ -1,26 +1,26 @@
 [
   {
-    "title": "UK announces ransomware payment ban for public sector orgs",
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
     "source": "BleepingComputer",
-    "published": "2026-12-03",
-    "tag": "RANSOMWARE"
+    "published": "2026-12-04",
+    "tag": "VULNERABILIDADES"
   },
   {
-    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+    "title": "Woolworths discloses data breach affecting up to 14 million Australians",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+    "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
     "source": "BleepingComputer",
-    "published": "2026-12-03",
+    "published": "2026-12-04",
     "tag": "CYBER NEWS"
   },
   {
-    "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
     "source": "BleepingComputer",
-    "published": "2026-12-02",
-    "tag": "CYBER NEWS"
+    "published": "2026-12-04",
+    "tag": "VULNERABILIDADES"
   }
 ]
