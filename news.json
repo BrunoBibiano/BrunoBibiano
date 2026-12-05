@@ -1,5 +1,13 @@
 [
   {
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "source": "BleepingComputer",
+    "published": "2026-12-05",
+    "tag": "CYBER NEWS"
+  },
+  {
     "title": "G.SKILL website hacked to distribute malware in software downloads",
     "summary": "Acompanhe a reportagem na fonte original.",
     "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -14,13 +22,5 @@
     "source": "BleepingComputer",
     "published": "2026-12-04",
     "tag": "VULNERABILIDADES"
-  },
-  {
-    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-    "source": "BleepingComputer",
-    "published": "2026-12-04",
-    "tag": "CYBER NEWS"
   }
 ]

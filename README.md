@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"><img src="./assets/news-1.gif" alt="G.SKILL website hacked to distribute malware in software downloads" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"><img src="./assets/news-2.gif" alt="Critical JetBrains TeamCity flaw exploited to hijack build agents" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/"><img src="./assets/news-3.gif" alt="Vibe hacking: AI lowers the bar for tinkerers and attackers" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"><img src="./assets/news-1.gif" alt="GL.iNet admits using reverse shells on routers during breach response" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"><img src="./assets/news-2.gif" alt="G.SKILL website hacked to distribute malware in software downloads" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"><img src="./assets/news-3.gif" alt="Critical JetBrains TeamCity flaw exploited to hijack build agents" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-04 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-05 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
