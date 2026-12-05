@@ -1,26 +1,26 @@
 [
   {
-    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-    "source": "BleepingComputer",
-    "published": "2026-12-04",
-    "tag": "VULNERABILIDADES"
-  },
-  {
-    "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
     "source": "BleepingComputer",
     "published": "2026-12-04",
     "tag": "CYBER NEWS"
   },
   {
-    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
     "source": "BleepingComputer",
     "published": "2026-12-04",
     "tag": "VULNERABILIDADES"
+  },
+  {
+    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "source": "BleepingComputer",
+    "published": "2026-12-04",
+    "tag": "CYBER NEWS"
   }
 ]
