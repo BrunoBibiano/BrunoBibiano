@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"><img src="./assets/news-1.gif" alt="Mixpanel discloses new security breach impacting customers" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"><img src="./assets/news-2.gif" alt="GL.iNet admits using reverse shells on routers during breach response" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"><img src="./assets/news-3.gif" alt="G.SKILL website hacked to distribute malware in software downloads" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"><img src="./assets/news-1.gif" alt="Principal Financial Group cyberattack forces systems offline" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"><img src="./assets/news-2.gif" alt="FBI urges automated defenses against AI-powered cyberattacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"><img src="./assets/news-3.gif" alt="Monash IVF data breach exposes fertility, patient data" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-05 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-06 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
