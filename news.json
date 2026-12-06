@@ -1,5 +1,13 @@
 [
   {
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "source": "BleepingComputer",
+    "published": "2026-12-05",
+    "tag": "CYBER NEWS"
+  },
+  {
     "title": "GL.iNet admits using reverse shells on routers during breach response",
     "summary": "Acompanhe a reportagem na fonte original.",
     "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
@@ -14,13 +22,5 @@
     "source": "BleepingComputer",
     "published": "2026-12-04",
     "tag": "CYBER NEWS"
-  },
-  {
-    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-    "source": "BleepingComputer",
-    "published": "2026-12-04",
-    "tag": "VULNERABILIDADES"
   }
 ]
