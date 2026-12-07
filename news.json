@@ -1,26 +1,26 @@
 [
   {
-    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
     "source": "BleepingComputer",
-    "published": "2026-12-06",
-    "tag": "VULNERABILIDADES"
-  },
-  {
-    "title": "Liberty Mutual investigates data breach after hackers email customers",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-    "source": "BleepingComputer",
-    "published": "2026-12-06",
+    "published": "2026-12-07",
     "tag": "CYBER NEWS"
   },
   {
-    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
     "source": "BleepingComputer",
-    "published": "2026-12-06",
+    "published": "2026-12-07",
+    "tag": "VULNERABILIDADES"
+  },
+  {
+    "title": "LG Energy Solution cyberattack disrupts global production",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+    "source": "BleepingComputer",
+    "published": "2026-12-07",
     "tag": "CYBER NEWS"
   }
 ]

@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"><img src="./assets/news-1.gif" alt="ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"><img src="./assets/news-2.gif" alt="Liberty Mutual investigates data breach after hackers email customers" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"><img src="./assets/news-3.gif" alt="Principal Financial Group hit by cyberattack, takes systems offline" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"><img src="./assets/news-1.gif" alt="Hackers flood GitHub with fake Windows apps to spread infostealers" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"><img src="./assets/news-2.gif" alt="Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"><img src="./assets/news-3.gif" alt="LG Energy Solution cyberattack disrupts global production" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-06 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-07 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
