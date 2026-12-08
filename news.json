@@ -1,26 +1,26 @@
 [
   {
-    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+    "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
     "source": "BleepingComputer",
-    "published": "2026-12-07",
+    "published": "2026-12-08",
     "tag": "CYBER NEWS"
   },
   {
-    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
     "source": "BleepingComputer",
-    "published": "2026-12-07",
+    "published": "2026-12-08",
+    "tag": "CYBER NEWS"
+  },
+  {
+    "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+    "source": "BleepingComputer",
+    "published": "2026-12-08",
     "tag": "VULNERABILIDADES"
-  },
-  {
-    "title": "LG Energy Solution cyberattack disrupts global production",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-    "source": "BleepingComputer",
-    "published": "2026-12-07",
-    "tag": "CYBER NEWS"
   }
 ]
