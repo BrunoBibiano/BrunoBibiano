@@ -53,9 +53,9 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"><img src="./assets/news-1.gif" alt="ExtendThemes supply chain attack creates rogue WordPress admins" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/"><img src="./assets/news-2.gif" alt="Microsoft releases Windows 10 KB5134642 extended security update" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"><img src="./assets/news-3.gif" alt="Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"><img src="./assets/news-1.gif" alt="AI-assisted hackers stole auth secrets in Apereo CAS attacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"><img src="./assets/news-2.gif" alt="AGCO cyberattack disrupts manufacturing, delays customer orders" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"><img src="./assets/news-3.gif" alt="ExtendThemes supply chain attack creates rogue WordPress admins" width="100%"/></a></td>
 </tr></table>
 
 <p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-08 · Clique nos cards para ler a matéria.</sub></p>
