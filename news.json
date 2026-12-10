@@ -1,26 +1,26 @@
 [
   {
-    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
     "source": "BleepingComputer",
-    "published": "2026-12-08",
+    "published": "2026-12-09",
     "tag": "CYBER NEWS"
   },
   {
-    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+    "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
     "source": "BleepingComputer",
-    "published": "2026-12-08",
+    "published": "2026-12-09",
     "tag": "CYBER NEWS"
   },
   {
-    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
     "source": "BleepingComputer",
-    "published": "2026-12-08",
+    "published": "2026-12-09",
     "tag": "CYBER NEWS"
   }
 ]

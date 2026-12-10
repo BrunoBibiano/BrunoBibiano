@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"><img src="./assets/news-1.gif" alt="AI-assisted hackers stole auth secrets in Apereo CAS attacks" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"><img src="./assets/news-2.gif" alt="AGCO cyberattack disrupts manufacturing, delays customer orders" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"><img src="./assets/news-3.gif" alt="ExtendThemes supply chain attack creates rogue WordPress admins" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"><img src="./assets/news-1.gif" alt="HashiCorp confirms Terraform cloud breach, suspends services" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"><img src="./assets/news-2.gif" alt="Bare metal host Latitude.sh breach led to customer server hacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"><img src="./assets/news-3.gif" alt="ClickFix attacks install OpenCode AI agent to steal victim’s data" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-08 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-09 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
