@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"><img src="./assets/news-1.gif" alt="HashiCorp confirms Terraform cloud breach, suspends services" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"><img src="./assets/news-2.gif" alt="Bare metal host Latitude.sh breach led to customer server hacks" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"><img src="./assets/news-3.gif" alt="ClickFix attacks install OpenCode AI agent to steal victim’s data" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"><img src="./assets/news-1.gif" alt="Exposed ransomware server reveals 238 compromised FortiGate firewalls" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"><img src="./assets/news-2.gif" alt="New Palo Alto Networks PAN-OS flaw actively targeted in attacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"><img src="./assets/news-3.gif" alt="New TurnTag ICS malware changed settings in attacks on water utilities" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-09 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-10 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
