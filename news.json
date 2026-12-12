@@ -1,26 +1,26 @@
 [
   {
-    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
     "source": "BleepingComputer",
-    "published": "2026-12-10",
-    "tag": "RANSOMWARE"
-  },
-  {
-    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-    "source": "BleepingComputer",
-    "published": "2026-12-10",
-    "tag": "VULNERABILIDADES"
-  },
-  {
-    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-    "source": "BleepingComputer",
-    "published": "2026-12-10",
+    "published": "2026-12-11",
     "tag": "CYBER NEWS"
+  },
+  {
+    "title": "Czech government shuts down IT systems to contain cyberattack",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+    "source": "BleepingComputer",
+    "published": "2026-12-11",
+    "tag": "CYBER NEWS"
+  },
+  {
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "source": "BleepingComputer",
+    "published": "2026-12-11",
+    "tag": "VULNERABILIDADES"
   }
 ]
