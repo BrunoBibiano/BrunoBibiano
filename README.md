@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"><img src="./assets/news-1.gif" alt="EVE Online data breach exposes players&#x27; real-world identities" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"><img src="./assets/news-2.gif" alt="AI-powered cyberattacks can be disrupted by Tetris, Breakout" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"><img src="./assets/news-3.gif" alt="Mobile Apps Are on the Front Line of Financial Cybercrime" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"><img src="./assets/news-1.gif" alt="Barnes &amp; Noble discloses data breach exposing customer info" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"><img src="./assets/news-2.gif" alt="Hackers poison Popup Maker plugin feed to backdoor WordPress websites" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"><img src="./assets/news-3.gif" alt="Official Windows Mailbird installer compromised to push malware" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-12 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-15 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
