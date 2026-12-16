@@ -53,9 +53,9 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"><img src="./assets/news-1.gif" alt="Barnes &amp; Noble discloses data breach exposing customer info" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"><img src="./assets/news-2.gif" alt="Hackers poison Popup Maker plugin feed to backdoor WordPress websites" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"><img src="./assets/news-3.gif" alt="Official Windows Mailbird installer compromised to push malware" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"><img src="./assets/news-1.gif" alt="Hackers breach Redsys payment gateway, 500,000 credit cards exposed" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"><img src="./assets/news-2.gif" alt="AI-powered attack hijacked DEUTZ SerDia updates to push infostealer" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"><img src="./assets/news-3.gif" alt="Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks" width="100%"/></a></td>
 </tr></table>
 
 <p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-15 · Clique nos cards para ler a matéria.</sub></p>
