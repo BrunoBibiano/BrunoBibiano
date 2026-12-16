@@ -1,26 +1,26 @@
 [
   {
-    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
     "source": "BleepingComputer",
-    "published": "2026-12-15",
-    "tag": "CYBER NEWS"
+    "published": "2026-12-16",
+    "tag": "VULNERABILIDADES"
   },
   {
-    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
     "source": "BleepingComputer",
-    "published": "2026-12-15",
-    "tag": "CYBER NEWS"
+    "published": "2026-12-16",
+    "tag": "VULNERABILIDADES"
   },
   {
-    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
     "source": "BleepingComputer",
-    "published": "2026-12-15",
-    "tag": "CYBER NEWS"
+    "published": "2026-12-16",
+    "tag": "VULNERABILIDADES"
   }
 ]
