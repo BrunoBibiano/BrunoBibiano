@@ -53,9 +53,9 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"><img src="./assets/news-1.gif" alt="US Justice Department confirms cyberattack amid AI hacking wave" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"><img src="./assets/news-2.gif" alt="Luxury watchmaker OMEGA discloses data breach impacting customers" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"><img src="./assets/news-3.gif" alt="Hostelworld data breach exposes guest bookings, contact details" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"><img src="./assets/news-1.gif" alt="NemesIIS exploitation: From reconnaissance to ransomware" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"><img src="./assets/news-2.gif" alt="Hackers now exploit max-severity SAP NetWeaver flaw in attacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"><img src="./assets/news-3.gif" alt="Microsoft: Windows IIS2Bleed flaw now exploited in attacks" width="100%"/></a></td>
 </tr></table>
 
 <p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-17 · Clique nos cards para ler a matéria.</sub></p>

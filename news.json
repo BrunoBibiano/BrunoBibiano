@@ -1,26 +1,26 @@
 [
   {
-    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
     "source": "BleepingComputer",
     "published": "2026-12-17",
-    "tag": "CYBER NEWS"
+    "tag": "RANSOMWARE"
   },
   {
-    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
     "source": "BleepingComputer",
-    "published": "2026-12-16",
-    "tag": "CYBER NEWS"
+    "published": "2026-12-17",
+    "tag": "VULNERABILIDADES"
   },
   {
-    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
     "source": "BleepingComputer",
-    "published": "2026-12-16",
-    "tag": "CYBER NEWS"
+    "published": "2026-12-17",
+    "tag": "VULNERABILIDADES"
   }
 ]
