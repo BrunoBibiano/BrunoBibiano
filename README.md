@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"><img src="./assets/news-1.gif" alt="Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"><img src="./assets/news-2.gif" alt="24-year-old Oracle24Shell database flaw lets remote hackers run commands" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"><img src="./assets/news-3.gif" alt="CISA warns of critical VMware vCenter Server flaw exploited in attacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"><img src="./assets/news-1.gif" alt="US Justice Department confirms cyberattack amid AI hacking wave" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"><img src="./assets/news-2.gif" alt="Luxury watchmaker OMEGA discloses data breach impacting customers" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"><img src="./assets/news-3.gif" alt="Hostelworld data breach exposes guest bookings, contact details" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-16 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-17 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">

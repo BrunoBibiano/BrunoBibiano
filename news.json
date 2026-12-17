@@ -1,26 +1,26 @@
 [
   {
-    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
     "source": "BleepingComputer",
-    "published": "2026-12-16",
-    "tag": "VULNERABILIDADES"
+    "published": "2026-12-17",
+    "tag": "CYBER NEWS"
   },
   {
-    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
     "source": "BleepingComputer",
     "published": "2026-12-16",
-    "tag": "VULNERABILIDADES"
+    "tag": "CYBER NEWS"
   },
   {
-    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
     "source": "BleepingComputer",
     "published": "2026-12-16",
-    "tag": "VULNERABILIDADES"
+    "tag": "CYBER NEWS"
   }
 ]
