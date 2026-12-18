@@ -1,26 +1,26 @@
 [
   {
-    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
     "source": "BleepingComputer",
     "published": "2026-12-17",
-    "tag": "RANSOMWARE"
+    "tag": "CYBER NEWS"
   },
   {
-    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "title": "Redis suffers security breach exposing customer database backups",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
     "source": "BleepingComputer",
     "published": "2026-12-17",
-    "tag": "VULNERABILIDADES"
+    "tag": "CYBER NEWS"
   },
   {
-    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "title": "Germany sends Android device alerts to Keenadu malware victims",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
     "source": "BleepingComputer",
     "published": "2026-12-17",
-    "tag": "VULNERABILIDADES"
+    "tag": "CYBER NEWS"
   }
 ]

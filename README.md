@@ -53,9 +53,9 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"><img src="./assets/news-1.gif" alt="NemesIIS exploitation: From reconnaissance to ransomware" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"><img src="./assets/news-2.gif" alt="Hackers now exploit max-severity SAP NetWeaver flaw in attacks" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"><img src="./assets/news-3.gif" alt="Microsoft: Windows IIS2Bleed flaw now exploited in attacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"><img src="./assets/news-1.gif" alt="Booking.com warns of third-party breach exposing ID verification data" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"><img src="./assets/news-2.gif" alt="Redis suffers security breach exposing customer database backups" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"><img src="./assets/news-3.gif" alt="Germany sends Android device alerts to Keenadu malware victims" width="100%"/></a></td>
 </tr></table>
 
 <p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-17 · Clique nos cards para ler a matéria.</sub></p>
