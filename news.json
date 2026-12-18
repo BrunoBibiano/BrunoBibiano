@@ -1,26 +1,26 @@
 [
   {
-    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
     "source": "BleepingComputer",
-    "published": "2026-12-17",
+    "published": "2026-12-18",
+    "tag": "VULNERABILIDADES"
+  },
+  {
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "source": "BleepingComputer",
+    "published": "2026-12-18",
     "tag": "CYBER NEWS"
   },
   {
-    "title": "Redis suffers security breach exposing customer database backups",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
     "source": "BleepingComputer",
-    "published": "2026-12-17",
-    "tag": "CYBER NEWS"
-  },
-  {
-    "title": "Germany sends Android device alerts to Keenadu malware victims",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-    "source": "BleepingComputer",
-    "published": "2026-12-17",
-    "tag": "CYBER NEWS"
+    "published": "2026-12-18",
+    "tag": "VULNERABILIDADES"
   }
 ]

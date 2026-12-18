@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"><img src="./assets/news-1.gif" alt="Booking.com warns of third-party breach exposing ID verification data" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"><img src="./assets/news-2.gif" alt="Redis suffers security breach exposing customer database backups" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"><img src="./assets/news-3.gif" alt="Germany sends Android device alerts to Keenadu malware victims" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"><img src="./assets/news-1.gif" alt="New Barracuda ESG vulnerability exploited in zero-day attacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"><img src="./assets/news-2.gif" alt="Deloitte data breach exposed info of nearly 390,000 employees" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"><img src="./assets/news-3.gif" alt="SonicWall warns of critical SMA1000 flaw targeted in attacks" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-17 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-18 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
