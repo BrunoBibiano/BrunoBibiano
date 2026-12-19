@@ -53,9 +53,9 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"><img src="./assets/news-1.gif" alt="New Barracuda ESG vulnerability exploited in zero-day attacks" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"><img src="./assets/news-2.gif" alt="Deloitte data breach exposed info of nearly 390,000 employees" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"><img src="./assets/news-3.gif" alt="SonicWall warns of critical SMA1000 flaw targeted in attacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"><img src="./assets/news-1.gif" alt="Quest Diagnostics breach exposes health data of 2.45 million patients" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"><img src="./assets/news-2.gif" alt="FreshBooks takes accounting platform offline after security threat" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"><img src="./assets/news-3.gif" alt="Polish energy giants hit by cyberattacks disrupting gas station sales" width="100%"/></a></td>
 </tr></table>
 
 <p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-18 · Clique nos cards para ler a matéria.</sub></p>

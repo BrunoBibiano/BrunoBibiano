@@ -1,26 +1,26 @@
 [
   {
-    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "published": "2026-12-18",
-    "tag": "VULNERABILIDADES"
-  },
-  {
-    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
     "source": "BleepingComputer",
     "published": "2026-12-18",
     "tag": "CYBER NEWS"
   },
   {
-    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "title": "FreshBooks takes accounting platform offline after security threat",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
     "source": "BleepingComputer",
     "published": "2026-12-18",
-    "tag": "VULNERABILIDADES"
+    "tag": "CYBER NEWS"
+  },
+  {
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "source": "BleepingComputer",
+    "published": "2026-12-18",
+    "tag": "CYBER NEWS"
   }
 ]
