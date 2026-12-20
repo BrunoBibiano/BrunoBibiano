@@ -1,5 +1,13 @@
 [
   {
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "source": "BleepingComputer",
+    "published": "2026-12-20",
+    "tag": "CYBER NEWS"
+  },
+  {
     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
     "summary": "Acompanhe a reportagem na fonte original.",
     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -13,14 +21,6 @@
     "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
     "source": "BleepingComputer",
     "published": "2026-12-19",
-    "tag": "CYBER NEWS"
-  },
-  {
-    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-    "source": "BleepingComputer",
-    "published": "2026-12-18",
     "tag": "CYBER NEWS"
   }
 ]
