@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"><img src="./assets/news-1.gif" alt="Hacker sentenced for Russian-backed attacks on U.S. energy sector" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"><img src="./assets/news-2.gif" alt="Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"><img src="./assets/news-3.gif" alt="Konami breach impacts up to 2.24 million accounts dating back to 2003" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"><img src="./assets/news-1.gif" alt="AI-powered ARTEX attacks target US chipmakers, federal agencies" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"><img src="./assets/news-2.gif" alt="LastPass warns of new phishing attacks targeting master passwords" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"><img src="./assets/news-3.gif" alt="Coinbase discloses vendor data breach exposing KYC verification info" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-20 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-21 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
