@@ -53,9 +53,9 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"><img src="./assets/news-1.gif" alt="AI-powered ARTEX attacks target US chipmakers, federal agencies" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"><img src="./assets/news-2.gif" alt="LastPass warns of new phishing attacks targeting master passwords" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"><img src="./assets/news-3.gif" alt="Coinbase discloses vendor data breach exposing KYC verification info" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"><img src="./assets/news-1.gif" alt="Yazio data breach exposes personal data of 26.5 million users" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"><img src="./assets/news-2.gif" alt="AI-powered ARTEX attacks target US chipmakers, federal agencies" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"><img src="./assets/news-3.gif" alt="LastPass warns of new phishing attacks targeting master passwords" width="100%"/></a></td>
 </tr></table>
 
 <p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-21 · Clique nos cards para ler a matéria.</sub></p>

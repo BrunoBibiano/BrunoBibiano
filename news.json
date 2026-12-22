@@ -1,5 +1,13 @@
 [
   {
+    "title": "Yazio data breach exposes personal data of 26.5 million users",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "source": "BleepingComputer",
+    "published": "2026-12-21",
+    "tag": "CYBER NEWS"
+  },
+  {
     "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
     "summary": "Acompanhe a reportagem na fonte original.",
     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
@@ -11,14 +19,6 @@
     "title": "LastPass warns of new phishing attacks targeting master passwords",
     "summary": "Acompanhe a reportagem na fonte original.",
     "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-    "source": "BleepingComputer",
-    "published": "2026-12-21",
-    "tag": "CYBER NEWS"
-  },
-  {
-    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
     "source": "BleepingComputer",
     "published": "2026-12-21",
     "tag": "CYBER NEWS"
