@@ -53,9 +53,9 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"><img src="./assets/news-1.gif" alt="Vercel removes 9,100 malicious AI skills stealing Windows credentials" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"><img src="./assets/news-2.gif" alt="USPS confirms cyberattack after &#x27;The Cabal&#x27; claims data theft" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"><img src="./assets/news-3.gif" alt="Ivanti shuts down ITSM cloud services after AI-driven cyberattack" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"><img src="./assets/news-1.gif" alt="Insurance giant Sompo warns of breach exposing 27.6 million records" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"><img src="./assets/news-2.gif" alt="Hackers breach Microsoft Cloud Partner environments at Dicker Data" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"><img src="./assets/news-3.gif" alt="Vercel removes 9,100 malicious AI skills stealing Windows credentials" width="100%"/></a></td>
 </tr></table>
 
 <p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-22 · Clique nos cards para ler a matéria.</sub></p>
