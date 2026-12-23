@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"><img src="./assets/news-1.gif" alt="Insurance giant Sompo warns of breach exposing 27.6 million records" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"><img src="./assets/news-2.gif" alt="Hackers breach Microsoft Cloud Partner environments at Dicker Data" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"><img src="./assets/news-3.gif" alt="Vercel removes 9,100 malicious AI skills stealing Windows credentials" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"><img src="./assets/news-1.gif" alt="InfraTrust warns of exploited network device flaws, AI-powered attacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"><img src="./assets/news-2.gif" alt="Game marketplace itch.io discloses data breach affecting early users" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"><img src="./assets/news-3.gif" alt="Financial services giant Voya discloses data breach affecting advisors" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-22 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-23 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
