@@ -1,26 +1,26 @@
 [
   {
-    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
     "source": "BleepingComputer",
-    "published": "2026-12-23",
+    "published": "2026-12-24",
     "tag": "CYBER NEWS"
   },
   {
-    "title": "Australian agencies pause online services over holidays to thwart hackers",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
     "source": "BleepingComputer",
-    "published": "2026-12-23",
-    "tag": "CYBER NEWS"
+    "published": "2026-12-24",
+    "tag": "VULNERABILIDADES"
   },
   {
-    "title": "W3C resets all account passwords after hackers breach its systems",
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
     "source": "BleepingComputer",
-    "published": "2026-12-23",
-    "tag": "CYBER NEWS"
+    "published": "2026-12-24",
+    "tag": "VULNERABILIDADES"
   }
 ]

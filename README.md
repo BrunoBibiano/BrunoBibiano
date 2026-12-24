@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"><img src="./assets/news-1.gif" alt="Casio says Yotpo breach exposed 1.35 million customer records" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"><img src="./assets/news-2.gif" alt="Australian agencies pause online services over holidays to thwart hackers" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"><img src="./assets/news-3.gif" alt="W3C resets all account passwords after hackers breach its systems" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"><img src="./assets/news-1.gif" alt="KFC Japan warns of data breach affecting up to 17.45 million customers" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"><img src="./assets/news-2.gif" alt="PaperCut NG, MF servers targeted in AI-assisted zero-day attacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"><img src="./assets/news-3.gif" alt="Microsoft shares mitigations for unpatched Windows SMB flaw" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-23 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-24 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
