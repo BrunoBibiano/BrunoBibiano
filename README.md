@@ -53,9 +53,9 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"><img src="./assets/news-1.gif" alt="InfraTrust warns of exploited network device flaws, AI-powered attacks" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"><img src="./assets/news-2.gif" alt="Game marketplace itch.io discloses data breach affecting early users" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"><img src="./assets/news-3.gif" alt="Financial services giant Voya discloses data breach affecting advisors" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"><img src="./assets/news-1.gif" alt="Casio says Yotpo breach exposed 1.35 million customer records" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"><img src="./assets/news-2.gif" alt="Australian agencies pause online services over holidays to thwart hackers" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"><img src="./assets/news-3.gif" alt="W3C resets all account passwords after hackers breach its systems" width="100%"/></a></td>
 </tr></table>
 
 <p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-23 · Clique nos cards para ler a matéria.</sub></p>
