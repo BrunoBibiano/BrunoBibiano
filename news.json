@@ -1,5 +1,13 @@
 [
   {
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "source": "BleepingComputer",
+    "published": "2026-12-25",
+    "tag": "CYBER NEWS"
+  },
+  {
     "title": "Singapore healthcare data breach impacts 1.1 million people",
     "summary": "Acompanhe a reportagem na fonte original.",
     "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -14,13 +22,5 @@
     "source": "BleepingComputer",
     "published": "2026-12-24",
     "tag": "CYBER NEWS"
-  },
-  {
-    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-    "source": "BleepingComputer",
-    "published": "2026-12-24",
-    "tag": "VULNERABILIDADES"
   }
 ]
