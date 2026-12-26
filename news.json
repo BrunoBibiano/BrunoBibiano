@@ -1,5 +1,13 @@
 [
   {
+    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "source": "BleepingComputer",
+    "published": "2026-12-26",
+    "tag": "VULNERABILIDADES"
+  },
+  {
     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
     "summary": "Acompanhe a reportagem na fonte original.",
     "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -11,14 +19,6 @@
     "title": "Singapore healthcare data breach impacts 1.1 million people",
     "summary": "Acompanhe a reportagem na fonte original.",
     "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-    "source": "BleepingComputer",
-    "published": "2026-12-24",
-    "tag": "CYBER NEWS"
-  },
-  {
-    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
     "source": "BleepingComputer",
     "published": "2026-12-24",
     "tag": "CYBER NEWS"

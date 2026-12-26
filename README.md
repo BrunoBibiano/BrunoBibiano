@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"><img src="./assets/news-1.gif" alt="Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"><img src="./assets/news-2.gif" alt="Singapore healthcare data breach impacts 1.1 million people" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"><img src="./assets/news-3.gif" alt="KFC Japan warns of data breach affecting up to 17.45 million customers" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"><img src="./assets/news-1.gif" alt="Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"><img src="./assets/news-2.gif" alt="Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"><img src="./assets/news-3.gif" alt="Singapore healthcare data breach impacts 1.1 million people" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-25 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-26 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
