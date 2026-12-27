@@ -1,5 +1,13 @@
 [
   {
+    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "source": "BleepingComputer",
+    "published": "2026-12-26",
+    "tag": "CYBER NEWS"
+  },
+  {
     "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
     "summary": "Acompanhe a reportagem na fonte original.",
     "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
@@ -13,14 +21,6 @@
     "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
     "source": "BleepingComputer",
     "published": "2026-12-25",
-    "tag": "CYBER NEWS"
-  },
-  {
-    "title": "Singapore healthcare data breach impacts 1.1 million people",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-    "source": "BleepingComputer",
-    "published": "2026-12-24",
     "tag": "CYBER NEWS"
   }
 ]
