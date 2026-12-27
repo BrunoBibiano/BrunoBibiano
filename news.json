@@ -1,26 +1,26 @@
 [
   {
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "source": "BleepingComputer",
+    "published": "2026-12-27",
+    "tag": "CYBER NEWS"
+  },
+  {
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "source": "BleepingComputer",
+    "published": "2026-12-27",
+    "tag": "CYBER NEWS"
+  },
+  {
     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
     "summary": "Acompanhe a reportagem na fonte original.",
     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
     "source": "BleepingComputer",
     "published": "2026-12-26",
-    "tag": "CYBER NEWS"
-  },
-  {
-    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-    "source": "BleepingComputer",
-    "published": "2026-12-26",
-    "tag": "VULNERABILIDADES"
-  },
-  {
-    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-    "source": "BleepingComputer",
-    "published": "2026-12-25",
     "tag": "CYBER NEWS"
   }
 ]
