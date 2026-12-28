@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"><img src="./assets/news-1.gif" alt="Vodafone data breach exposes banking details of some UK customers" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"><img src="./assets/news-2.gif" alt="Rogers warns of data breach impacting internet and TV customers" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"><img src="./assets/news-3.gif" alt="Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"><img src="./assets/news-1.gif" alt="HaloPSA urges self-hosted users to go offline amid zero-day attacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"><img src="./assets/news-2.gif" alt="Mistral AI discloses breach, asks users to rotate credentials" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"><img src="./assets/news-3.gif" alt="Academic publishing giant Springer Nature hit by cyberattack" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-27 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-28 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">

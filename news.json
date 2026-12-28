@@ -1,26 +1,26 @@
 [
   {
-    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
     "source": "BleepingComputer",
-    "published": "2026-12-27",
+    "published": "2026-12-28",
+    "tag": "VULNERABILIDADES"
+  },
+  {
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "source": "BleepingComputer",
+    "published": "2026-12-28",
     "tag": "CYBER NEWS"
   },
   {
-    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "title": "Academic publishing giant Springer Nature hit by cyberattack",
     "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
     "source": "BleepingComputer",
-    "published": "2026-12-27",
-    "tag": "CYBER NEWS"
-  },
-  {
-    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-    "source": "BleepingComputer",
-    "published": "2026-12-26",
+    "published": "2026-12-28",
     "tag": "CYBER NEWS"
   }
 ]
