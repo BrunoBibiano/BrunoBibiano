@@ -53,9 +53,9 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"><img src="./assets/news-1.gif" alt="HaloPSA urges self-hosted users to go offline amid zero-day attacks" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"><img src="./assets/news-2.gif" alt="Mistral AI discloses breach, asks users to rotate credentials" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"><img src="./assets/news-3.gif" alt="Academic publishing giant Springer Nature hit by cyberattack" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"><img src="./assets/news-1.gif" alt="Japan suspends some online services after My Number Portal breach" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"><img src="./assets/news-2.gif" alt="Blackboard confirms security breach behind global LMS outage" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"><img src="./assets/news-3.gif" alt="HaloPSA urges self-hosted users to go offline amid zero-day attacks" width="100%"/></a></td>
 </tr></table>
 
 <p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-28 · Clique nos cards para ler a matéria.</sub></p>
