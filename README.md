@@ -53,9 +53,9 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"><img src="./assets/news-1.gif" alt="Wyoming declares state of emergency after flood of cyberattacks" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"><img src="./assets/news-2.gif" alt="Google confirms hackers stole Gemini 4 AI model code in breach" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"><img src="./assets/news-3.gif" alt="Red Hat takes Ansible Galaxy offline following security breach" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"><img src="./assets/news-1.gif" alt="PaperCut patches seven flaws exploited in zero-day attacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"><img src="./assets/news-2.gif" alt="Hackers exploit critical RCE flaw in ByteDance AI agent" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"><img src="./assets/news-3.gif" alt="Wyoming declares state of emergency after flood of cyberattacks" width="100%"/></a></td>
 </tr></table>
 
 <p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-29 · Clique nos cards para ler a matéria.</sub></p>

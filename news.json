@@ -1,24 +1,24 @@
 [
   {
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-29",
+    "tag": "VULNERABILIDADES"
+  },
+  {
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "summary": "Acompanhe a reportagem na fonte original.",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "source": "BleepingComputer",
+    "published": "2026-12-29",
+    "tag": "VULNERABILIDADES"
+  },
+  {
     "title": "Wyoming declares state of emergency after flood of cyberattacks",
     "summary": "Acompanhe a reportagem na fonte original.",
     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-    "source": "BleepingComputer",
-    "published": "2026-12-29",
-    "tag": "CYBER NEWS"
-  },
-  {
-    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-    "source": "BleepingComputer",
-    "published": "2026-12-29",
-    "tag": "CYBER NEWS"
-  },
-  {
-    "title": "Red Hat takes Ansible Galaxy offline following security breach",
-    "summary": "Acompanhe a reportagem na fonte original.",
-    "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
     "source": "BleepingComputer",
     "published": "2026-12-29",
     "tag": "CYBER NEWS"
