@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"><img src="./assets/news-1.gif" alt="PaperCut patches seven flaws exploited in zero-day attacks" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"><img src="./assets/news-2.gif" alt="Hackers exploit critical RCE flaw in ByteDance AI agent" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"><img src="./assets/news-3.gif" alt="Wyoming declares state of emergency after flood of cyberattacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"><img src="./assets/news-1.gif" alt="Princess Cruises phishing emails use real customer booking data" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"><img src="./assets/news-2.gif" alt="Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"><img src="./assets/news-3.gif" alt="Apache Software Foundation discloses breach, resets credentials" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-29 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-30 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
