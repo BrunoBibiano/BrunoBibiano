@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"><img src="./assets/news-1.gif" alt="Princess Cruises phishing emails use real customer booking data" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"><img src="./assets/news-2.gif" alt="Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"><img src="./assets/news-3.gif" alt="Apache Software Foundation discloses breach, resets credentials" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"><img src="./assets/news-1.gif" alt="Anthropic confirms failed cyberattacks amid Google AI breach" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"><img src="./assets/news-2.gif" alt="Vail Resorts data breach exposed personal info of 8.9 million guests" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"><img src="./assets/news-3.gif" alt="Zoho confirms data breach after hackers compromise employee accounts" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-30 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-31 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
