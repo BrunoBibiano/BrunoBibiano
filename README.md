@@ -53,12 +53,12 @@
 
 <!-- NEWS:START -->
 <table><tr>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"><img src="./assets/news-1.gif" alt="Virginia declares state of emergency over escalating AI cyberattacks" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"><img src="./assets/news-2.gif" alt="Anthropic confirms failed cyberattacks amid Google AI breach" width="100%"/></a></td>
-<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"><img src="./assets/news-3.gif" alt="Vail Resorts data breach exposed personal info of 8.9 million guests" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"><img src="./assets/news-1.gif" alt="New iOS exploit kit &quot;d0wnp0ur&quot; targets iPhones to steal session cookies" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"><img src="./assets/news-2.gif" alt="Virginia declares state of emergency over escalating AI cyberattacks" width="100%"/></a></td>
+<td width="33%"><a href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"><img src="./assets/news-3.gif" alt="Anthropic confirms failed cyberattacks amid Google AI breach" width="100%"/></a></td>
 </tr></table>
 
-<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2026-12-31 · Clique nos cards para ler a matéria.</sub></p>
+<p align="center"><sub>Fonte: BleepingComputer · Títulos originais podem estar em inglês · Data da última seleção: 2027-01-01 · Clique nos cards para ler a matéria.</sub></p>
 <!-- NEWS:END -->
 
 <p align="center">
